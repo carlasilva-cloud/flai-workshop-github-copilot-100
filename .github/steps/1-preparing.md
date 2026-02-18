@@ -8,7 +8,48 @@ Right-click the below button to open the **Create Codespace** page in a new tab.
 
 > [!NOTE]
 > The Codespace will take a few minutes to provision. While it's setting up, continue reading below to learn about the application we'll be building!
+I'll help you with both questions!
 
+First, let me explain the project structure and how to run it:
+
+## Project Structure
+
+This appears to be a Python-based workshop project for GitHub Copilot. Based on typical repository structures, it likely contains:
+
+- **Source code files** - Python scripts and modules
+- **Configuration files** - Requirements, setup files
+- **Documentation** - README, guides, workshop materials
+- **Examples/Exercises** - Workshop activities and samples
+
+## How to Run It
+
+Typically for a Python workshop project, you would:
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/carlasilva-cloud/flai-workshop-github-copilot-100.git
+   cd flai-workshop-github-copilot-100
+   ```
+
+2. **Set up a virtual environment**
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+
+3. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Run the main script or follow workshop instructions**
+   ```bash
+   python main.py  # or as specified in the README
+   ```
+
+---
+
+**Note**: You mentioned "code in the selection" but I don't see any code snippet attached. If you share the specific code selection you'd like documented, I'll be happy to generate a documentation comment for it in a markdown code block!
 ## Step 1: Hello Copilot
 
 Welcome to your **"Getting Started with GitHub Copilot"** exercise! :robot:
